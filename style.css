@@ -1,0 +1,74 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #111; /* dark charcoal */
+  color: #f5f5f5; /* off-white text */
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+header {
+  background: #1a1a1a; /* charcoal card */
+  padding: 15px;
+  text-align: center;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  border: 1px solid #333;
+}
+
+header a {
+  color: #ffb3d1; /* light pink */
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header a:hover {
+  color: #ff6b9e; /* hot pink on hover */
+}
+
+section {
+  background: #1a1a1a; /* charcoal card */
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  box-shadow: 0 4px 12px rgba(255, 107, 158, 0.2);
+}
+
+h1, h2, h3, h4 {
+  color: #ff6b9e; /* hot pink headings - POP! */
+}
+
+img {
+  max-width: 200px;
+  border-radius: 50%;
+  border: 3px solid #ff6b9e; /* pink border */
+  display: block;
+  margin: 15px 0;
+}
+
+a {
+  color: #ffb3d1;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ff6b9e;
+}
+
+/* CV Button */
+#Resume a {
+  background: #ff6b9e; /* hot pink button */
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+#Resume a:hover {
+  background: #ff4d8b;
+  text-decoration: none;
+}
